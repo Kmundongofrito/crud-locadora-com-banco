@@ -15,7 +15,7 @@ app.use("/filmes", filmeRoutes)
 app.use("/diretores", diretorRoutes)
 
 app.get("/", (req, res) => {
-    res.send("API locadora funcionando!")
+    res.send("API locadora funcionando!8==D")
 })
 
 module.exports = app
